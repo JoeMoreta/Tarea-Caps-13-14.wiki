@@ -6,6 +6,7 @@
 ## **Marco Teórico:**
 ### a) Capítulo 13:
 
+![image](https://user-images.githubusercontent.com/105681693/185289246-118d74e1-7001-46d2-86aa-bd508fb6c146.png)
 
 
 ### b) Capítulo 14:
@@ -13,9 +14,9 @@
 
 
 ## **Resolución de ejercicios:**
-### Capítulo 11:
+### Capítulo 13:
 
-### Capítulo 12:
+### Capítulo 14:
 
 
 ## Conclusiones:
@@ -28,7 +29,7 @@
 
 ## Bibliografía:
 
-- 
+- https://www.goconqr.com/mapamental/15904842/inductores
 
 - file:///C:/Users/EQUIPO/Desktop/Circuitos/5%20Principios%20de%20circuitos%20electricos%20Floyd-protegido.pdf
 
