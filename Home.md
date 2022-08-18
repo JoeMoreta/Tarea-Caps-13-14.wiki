@@ -128,7 +128,103 @@ Solucion:
 
 ### Capítulo 14:
 
+2. Determine el coeficiente de acoplamiento cuando LM = 1 µH, L1 = 8 µH, y L2 = 2 µH.
 
+image
+
+4. Cierto transformador tiene 250 vueltas en su devanado primario. Para duplicar el voltaje, ¿cuántas vueltas debe haber en el devanado secundario?
+
+image
+
+6. Para elevar 240 V de ca a 720 V, ¿cuál debe ser la relación de vueltas?
+
+image
+
+8. ¿Cuántos volts primarios se deben aplicar a un transformador que tiene relación de vueltas de 10 para obtener un voltaje secundario de 60 V de ca?
+
+image
+
+10. El devanado primario de un transformador tiene 1200 V a través de él. ¿Cuál es el voltaje secundario si la relación de vueltas es de 0.2?
+
+image
+
+12. ¿Cuál es el voltaje a través de la carga en cada uno de los circuitos de la figura 14-43?
+
+Circuito 1
+
+image
+
+Solucion:
+
+image
+
+Circuito 2
+
+image
+
+Solucion:
+
+image
+
+14. Determine Is en la figura 14-45. ¿Cuál es el valor de RL?
+
+image
+
+Solucion:
+
+image
+
+16. ¿Cuál es la resistencia en la carga vista por la fuente en la figura 14-47?
+
+image
+
+Solucion:
+
+image
+
+18. En el circuito de la figura 14-49, encuentre la relación de vueltas requerida para suministrar potencia máxima al altavoz de 4 Ω
+
+image
+
+Solucion:
+
+image
+
+22. ¿Cuál es la eficiencia del transformador en el problema 21?
+
+image
+
+24. La potencia nominal de cierto transformador es de 1 kVA. El transformador opera a 60 Hz y 120 V de ca. El voltaje secundario es de 600 V.
+
+image image
+
+26. La potencia nominal de cierto transformador es de 5 kVA, 2400/120 V, a 60 Hz.
+
+image
+
+28. Con los voltajes indicados en la figura 14-52, determine la relación de vueltas de cada sección de toma del devanado secundario al devanado primario
+
+image
+
+Solucion:
+
+image
+
+30. En la figura 14-54, cada primario puede acomodar 120 V de ca. ¿Cómo se deberán conectar los primarios para que operen con 240 V de ca? Determine cada voltaje secundario para operación con 240 V
+
+image
+
+Solucion:
+
+Vsec=nVpri
+
+Vsec=(0.1)(240)=24V
+
+Vsec=(0.2)(240)=48V
+
+Vsec=(0.5)(240)=120V
+
+Vsec=(1)(240)=240V
 ## Conclusiones:
 - Aprendimos la funcionalidad de los inductores y transformadores en circuitos eléctricos.
 - Los transformadores son algo delicado e importante de aprender.
