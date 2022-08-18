@@ -11,6 +11,7 @@
 
 ### b) Capítulo 14:
 
+![image](https://user-images.githubusercontent.com/105681693/185289546-65d68414-c650-4038-ba61-fc7886448381.png)
 
 
 ## **Resolución de ejercicios:**
@@ -30,6 +31,8 @@
 ## Bibliografía:
 
 - https://www.goconqr.com/mapamental/15904842/inductores
+
+- https://www.goconqr.com/mindmap/3967827/transformadores
 
 - file:///C:/Users/EQUIPO/Desktop/Circuitos/5%20Principios%20de%20circuitos%20electricos%20Floyd-protegido.pdf
 
